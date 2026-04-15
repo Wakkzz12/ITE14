@@ -1,0 +1,5 @@
+"The Canterbury Tales" by Chaucer, G.
+"Algorithms" by Sedgewick, R.
+"The C Programming Language" by Kerninghan, B. and Ritchie, D.
+END
+
